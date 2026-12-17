@@ -2,7 +2,7 @@
 ![teste](./github-header-banner.png)
 
 
-Sou jovem Aprendiz de TI na **Telefónica Tech** (Vivo Empresas), onde trabalho com redes, automação de processos e banco de dados. Estudo Análise e Desenvolvimento de Sistemas na Fatec Santana de Parnaíba e sou técnico em Desenvolvimento de Sistemas pela ETEC.
+Sou jovem Aprendiz de TI na **Telefónica Tech** (Vivo Empresas), onde trabalho com automação de processos, suporte e redes. Estudo Análise e Desenvolvimento de Sistemas na Fatec Santana de Parnaíba e sou técnico em Desenvolvimento de Sistemas pela ETEC.
 
 Comecei pelo código e fui parar na infraestrutura: hoje o que mais me interessa é entender como as coisas se conectam e como fazer tarefas repetitivas rodarem sozinhas. 
 
